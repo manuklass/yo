@@ -1,0 +1,15 @@
+{
+  "name": "macrofactor-operator",
+  "version": "0.1.0",
+  "description": "Operates the MacroFactor (nutrition) and MacroFactor Workouts apps on the home phone: data export to the inbox, workout templates and programs built or imported from an .xlsx, recipes and custom foods, goals and nutrition programs. The import of the export stays nutrition-manager's import-food and fitness-manager's import-workouts.",
+  "author": {
+    "name": "life-os"
+  },
+  "keywords": [
+    "macrofactor",
+    "nutrition",
+    "workouts",
+    "phone",
+    "export"
+  ]
+}
